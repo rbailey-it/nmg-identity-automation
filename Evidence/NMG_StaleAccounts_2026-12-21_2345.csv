@@ -1,0 +1,15 @@
+﻿"Name","SamAccountName","Department","Title","LastLogonDate","Enabled","Description"
+"TEST DO NOT USE","test.user","IT","Test Account","2/14/2023 7:34:22 PM","True","DO NOT USE"
+"svc_legacyfax","svc_legacyfax","Service Accounts","Service Account","7/24/2023 7:34:23 PM","True","Fax server, decommissioned"
+"Harold Grady","hgrady","IT","Systems Analyst","12/21/2023 7:34:21 PM","True",
+"svc_scanner","svc_scanner","Service Accounts","Service Account","7/8/2024 7:34:23 PM","True","Created by vendor, purpose unknown"
+"Marcus Webb 2","mwebb2","Operations","Registered Nurse","4/4/2025 7:34:22 PM","True","Duplicate account"
+"Roland Pace","rpace","Operations","Facilities Technician","10/10/2025 7:34:21 PM","True",
+"TEMP Imaging","temp.imaging","Operations","Shared Temp Account","1/9/2026 7:34:22 PM","True","Shared account"
+"Owen Radcliffe","oradcliffe","Operations","Contract Radiology Tech","2/16/2026 7:34:21 PM","True","Contractor"
+"Vaughn Sterling","vsterling","Operations","Lab Technician","3/1/2026 7:34:22 PM","True",
+"Denise Whitlock","dwhitlock","Operations","Scheduler","4/5/2026 7:34:21 PM","True",
+"Kathy Ferreira","kferreira","Operations","Registered Nurse","5/15/2026 7:34:21 PM","True",
+"Camille Ashford","cashford","Operations","Medical Assistant","6/1/2026 7:34:22 PM","True",
+"Imani Okoro","iokoro","Operations","Pharmacy Technician","6/22/2026 7:34:22 PM","True",
+"Jennifer Voss","jvoss","Finance","Billing Specialist","6/30/2026 7:34:21 PM","True",
